@@ -1,0 +1,54 @@
+name: Build FAZIK_SOFT (.jar + .cfg)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.12'
+
+      - name: Locate project and build Fabric Mod (.jar)
+        run: |
+          BUILD_FILE=$(find . -maxdepth 3 -name "build.gradle" | head -n 1)
+          if [ -z "$BUILD_FILE" ]; then
+            echo "XATO: build.gradle topilmadi! ZIP arxiv ichidagi fabric-mod-source papkasini repository'ga yuklang."
+            exit 1
+          fi
+          MOD_DIR=$(dirname "$BUILD_FILE")
+          echo "MOD_DIR=$MOD_DIR" >> $GITHUB_ENV
+          cd "$MOD_DIR"
+          gradle build --no-daemon
+
+      - name: Prepare Release Folder (.jar + .cfg)
+        run: |
+          CFG_FILE=$(find . -path "./release" -prune -o -name "fazik_soft.cfg" -print | head -n 1)
+          JSON_FILE=$(find . -path "./release" -prune -o -name "fazik_soft_config.json" -print | head -n 1)
+          mkdir -p release/mods
+          mkdir -p release/config/fazik_soft
+          JAR_FILE=$(find "$MOD_DIR/build/libs" -maxdepth 1 -name "fazik_soft-*.jar" ! -name "*-sources.jar" | head -n 1)
+          cp "$JAR_FILE" release/mods/
+          if [ -n "$CFG_FILE" ]; then cp "$CFG_FILE" release/config/fazik_soft/; fi
+          if [ -n "$JSON_FILE" ]; then cp "$JSON_FILE" release/config/fazik_soft/; fi
+
+      - name: Upload FAZIK_SOFT (.jar + .cfg)
+        uses: actions/upload-artifact@v4
+        with:
+          name: FAZIK_SOFT_1.21.4_jar_and_cfg
+          path: release/

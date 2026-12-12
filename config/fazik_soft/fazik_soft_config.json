@@ -1,0 +1,568 @@
+{
+  "client": "FAZIK_SOFT",
+  "server": "plaay.fazik.uz",
+  "channel": "@fazik_server",
+  "minecraftVersion": "1.21.4",
+  "compatibleVersions": [
+    "1.20.1",
+    "1.20.4",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.4"
+  ],
+  "banFreeOnFazik": true,
+  "staffModuleIncluded": false,
+  "theme": {
+    "darkMode": true,
+    "accent": "violet",
+    "hudScale": 1
+  },
+  "modules": [
+    {
+      "id": "sprint_helper",
+      "name": "SprintHelper",
+      "nameUz": "Yugurish Yordamchisi",
+      "category": "combat",
+      "enabled": true,
+      "favorite": true,
+      "keybind": "R",
+      "options": {
+        "hud_tag": true,
+        "smooth": true
+      }
+    },
+    {
+      "id": "mace_timer",
+      "name": "MaceTimer",
+      "nameUz": "Mace Taymeri",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "height_bar": true,
+        "min_blocks": 3
+      }
+    },
+    {
+      "id": "totem_counter",
+      "name": "TotemCounter",
+      "nameUz": "Totem Hisoblagich",
+      "category": "combat",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "low_warn": true,
+        "sound": false
+      }
+    },
+    {
+      "id": "shield_status",
+      "name": "ShieldStatus",
+      "nameUz": "Qalqon Holati",
+      "category": "combat",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "show_ms": false
+      }
+    },
+    {
+      "id": "crosshair_plus",
+      "name": "CrosshairPlus",
+      "nameUz": "Maxsus Nishon",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "style": "Krest",
+        "size": 6
+      }
+    },
+    {
+      "id": "hit_color",
+      "name": "HitColor",
+      "nameUz": "Zarba Rangi",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "alpha": 40
+      }
+    },
+    {
+      "id": "cps_counter",
+      "name": "CPSCounter",
+      "nameUz": "CPS Hisoblagich",
+      "category": "combat",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "rmb": true
+      }
+    },
+    {
+      "id": "reach_display",
+      "name": "ReachDisplay",
+      "nameUz": "Zarba Masofasi",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "decimals": "0.01"
+      }
+    },
+    {
+      "id": "combo_tracker",
+      "name": "ComboTracker",
+      "nameUz": "Kombo Hisoblagich",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "reset_sec": 3
+      }
+    },
+    {
+      "id": "item_physics",
+      "name": "ItemPhysics",
+      "nameUz": "Buyum Fizikasi",
+      "category": "combat",
+      "enabled": true,
+      "favorite": false,
+      "keybind": "C",
+      "options": {
+        "rotate": false
+      }
+    },
+    {
+      "id": "no_hurt_cam",
+      "name": "NoHurtCam",
+      "nameUz": "Kamera Silkinmasligi",
+      "category": "combat",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "intensity": 85
+      }
+    },
+    {
+      "id": "crit_particles",
+      "name": "CritParticles",
+      "nameUz": "Krit Zarrachalari",
+      "category": "combat",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "scale": 1.2
+      }
+    },
+    {
+      "id": "toggle_sprint",
+      "name": "ToggleSprint",
+      "nameUz": "Doimiy Yugurish",
+      "category": "movement",
+      "enabled": true,
+      "favorite": true,
+      "keybind": "V",
+      "options": {
+        "show_state": true
+      }
+    },
+    {
+      "id": "toggle_sneak",
+      "name": "ToggleSneak",
+      "nameUz": "Doimiy Egilish",
+      "category": "movement",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "inv_sneak": false
+      }
+    },
+    {
+      "id": "elytra_hud",
+      "name": "ElytraHUD",
+      "nameUz": "Elitra Paneli",
+      "category": "movement",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "warn_pct": 15
+      }
+    },
+    {
+      "id": "speedometer",
+      "name": "Speedometer",
+      "nameUz": "Tezlik O‘lchagich",
+      "category": "movement",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "vertical": false
+      }
+    },
+    {
+      "id": "keystrokes",
+      "name": "Keystrokes",
+      "nameUz": "Tugmalar Paneli",
+      "category": "movement",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "show_cps": true
+      }
+    },
+    {
+      "id": "parkour_tip",
+      "name": "ParkourHelper",
+      "nameUz": "Parkur Yordamchisi",
+      "category": "movement",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "outline": true
+      }
+    },
+    {
+      "id": "armor_hud",
+      "name": "ArmorHUD",
+      "nameUz": "Zirh Ko‘rsatkichi",
+      "category": "player",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "percent": true
+      }
+    },
+    {
+      "id": "durability_alert",
+      "name": "DurabilityAlert",
+      "nameUz": "Sinish Ogohlantirishi",
+      "category": "player",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "threshold": 20
+      }
+    },
+    {
+      "id": "inv_search",
+      "name": "InvSearch",
+      "nameUz": "Inventar Qidiruvi",
+      "category": "player",
+      "enabled": false,
+      "favorite": false,
+      "keybind": "F",
+      "options": {
+        "highlight": true
+      }
+    },
+    {
+      "id": "quick_sort",
+      "name": "QuickSort",
+      "nameUz": "Tez Saralash",
+      "category": "player",
+      "enabled": false,
+      "favorite": false,
+      "keybind": "X",
+      "options": {
+        "mode": "Turkum bo‘yicha"
+      }
+    },
+    {
+      "id": "auto_eat_alert",
+      "name": "HungerAlert",
+      "nameUz": "Ochlik Eslatmasi",
+      "category": "player",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "level": 8
+      }
+    },
+    {
+      "id": "slot_lock",
+      "name": "SlotLock",
+      "nameUz": "Slot Qulflash",
+      "category": "player",
+      "enabled": true,
+      "favorite": false,
+      "keybind": "L",
+      "options": {
+        "lock_icon": true
+      }
+    },
+    {
+      "id": "offhand_hud",
+      "name": "OffhandHUD",
+      "nameUz": "Chap Qo‘l Paneli",
+      "category": "player",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "compact": true
+      }
+    },
+    {
+      "id": "xp_tracker",
+      "name": "XPTracker",
+      "nameUz": "Tajriba Hisoblagich",
+      "category": "player",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "show_bar": true
+      }
+    },
+    {
+      "id": "tooltip_plus",
+      "name": "ToolTipPlus",
+      "nameUz": "Buyum Ma’lumoti+",
+      "category": "player",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "shulker_preview": true
+      }
+    },
+    {
+      "id": "potion_hud",
+      "name": "PotionHUD",
+      "nameUz": "Effektlar Paneli",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "compact": true
+      }
+    },
+    {
+      "id": "cooldown_hud",
+      "name": "CooldownHUD",
+      "nameUz": "Kutish Vaqti",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "decimals": true
+      }
+    },
+    {
+      "id": "keybind_hud",
+      "name": "KeybindHUD",
+      "nameUz": "Tugmalar Ro‘yxati",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "only_active": true
+      }
+    },
+    {
+      "id": "nearby_hud",
+      "name": "NearbyHUD",
+      "nameUz": "Yaqin Atrofdagilar",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "range": 48
+      }
+    },
+    {
+      "id": "target_hud",
+      "name": "TargetHUD",
+      "nameUz": "Nishon Paneli",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "show_armor": true
+      }
+    },
+    {
+      "id": "biome_coords",
+      "name": "BiomeCoords",
+      "nameUz": "Biom va Koordinata",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "nether": false
+      }
+    },
+    {
+      "id": "full_bright",
+      "name": "FullBright",
+      "nameUz": "Yorug‘lik (Gamma)",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": true,
+      "keybind": "G",
+      "options": {
+        "gamma": 100
+      }
+    },
+    {
+      "id": "low_fire",
+      "name": "LowFire",
+      "nameUz": "Past Olov",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "height": 35
+      }
+    },
+    {
+      "id": "zoom_optic",
+      "name": "ZoomOptic",
+      "nameUz": "Yaqinlashtirish (Zoom)",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": "C",
+      "options": {
+        "zoom_factor": 4
+      }
+    },
+    {
+      "id": "free_look",
+      "name": "FreeLook",
+      "nameUz": "Erkin Kamera",
+      "category": "visuals",
+      "enabled": false,
+      "favorite": false,
+      "keybind": "Alt",
+      "options": {
+        "invert": false
+      }
+    },
+    {
+      "id": "waypoints",
+      "name": "Waypoints",
+      "nameUz": "Belgilar (Waypoints)",
+      "category": "visuals",
+      "enabled": false,
+      "favorite": false,
+      "keybind": "M",
+      "options": {
+        "beams": true
+      }
+    },
+    {
+      "id": "notifications",
+      "name": "Notifications",
+      "nameUz": "Bildirishnomalar",
+      "category": "visuals",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "duration": 3
+      }
+    },
+    {
+      "id": "fps_boost",
+      "name": "FPSBoost",
+      "nameUz": "FPS Oshirgich",
+      "category": "misc",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "particles": true,
+        "entity_cull": true
+      }
+    },
+    {
+      "id": "auto_gg",
+      "name": "AutoGG",
+      "nameUz": "Avto GG",
+      "category": "misc",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "phrase": "GG!"
+      }
+    },
+    {
+      "id": "streamer_mode",
+      "name": "StreamerMode",
+      "nameUz": "Strimer Rejimi",
+      "category": "misc",
+      "enabled": false,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "hide_coords": true
+      }
+    },
+    {
+      "id": "music_hud",
+      "name": "MusicHUD",
+      "nameUz": "Musiqa Ko‘rsatkichi",
+      "category": "misc",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "animate": true
+      }
+    },
+    {
+      "id": "fazik_watermark",
+      "name": "FazikWatermark",
+      "nameUz": "FAZIK Yorlig‘i",
+      "category": "misc",
+      "enabled": true,
+      "favorite": true,
+      "keybind": null,
+      "options": {
+        "show_tps": true
+      }
+    },
+    {
+      "id": "auto_reconnect",
+      "name": "AutoReconnect",
+      "nameUz": "Qayta Ulanish",
+      "category": "misc",
+      "enabled": true,
+      "favorite": false,
+      "keybind": null,
+      "options": {
+        "delay": 5
+      }
+    }
+  ]
+}

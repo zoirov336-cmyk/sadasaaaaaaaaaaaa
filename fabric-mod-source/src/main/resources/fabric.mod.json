@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "fazik_soft",
+  "version": "${version}",
+  "name": "FAZIK_SOFT",
+  "description": "plaay.fazik.uz serveri uchun halol, bansiz va o'zbek tilidagi yordamchi HUD klienti (Staffs funksiyasisiz).",
+  "authors": [
+    "FAZIK Server"
+  ],
+  "contact": {
+    "homepage": "https://t.me/fazik_server"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "uz.fazik.soft.FazikSoftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
